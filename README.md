@@ -9,7 +9,7 @@ Current projects as of 11/30/26:
 - [Budget Checker](https://github.com/jpxmark/Data-Analytics-Projects): compares spending against a budget
 - [Calculator](https://github.com/jpxmark/Data-Analytics-Projects): basic calculator, rebuilt with functions
 
-📫 Connect with me on [LinkedIn]((https://www.linkedin.com/in/mark-gutierrez10/))
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/mark-gutierrez10/)
 
 <!--
 **jpxmark/jpxmark** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
